@@ -12,6 +12,10 @@ Feature: Moving a section updates section navigation links
       | coursedisplay | 0        |
       | numsections   | 5        |
       | initsections  | 1        |
+    And the following "user preferences" exist:
+      | user  | preference               | value |
+      | admin | behat_keep_drawer_closed | 1     |
+      | admin | drawer-open-block        | 0     |
 
   @javascript
   Scenario: Move section action updates section navigation
